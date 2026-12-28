@@ -1,0 +1,13 @@
+# Secrets et fichiers locaux
+.env
+*.tfvars
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Java et React
+target/
+node_modules/
+dist/
